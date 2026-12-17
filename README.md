@@ -1,4 +1,3 @@
-<!-- This file goes in a public repo named exactly like your GitHub username: gchalla2503/gchalla2503 -->
 # Hi, I'm Geetha 👋
 
 **Data Engineer** · 5+ years building batch and streaming platforms on AWS, Snowflake and Databricks · building GenAI agents and RAG for data teams
@@ -17,5 +16,3 @@
 
 ## Tech
 Python · SQL · PySpark · Airflow · dbt · Snowflake · AWS (Glue, EMR, Redshift, Kinesis, Lambda, Step Functions, Bedrock) · Databricks / Delta Lake · Kafka · GitHub Actions · Power BI
-
-📫 [LinkedIn](<link>) · 📄 [Resume](<link>)
